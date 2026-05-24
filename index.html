@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soniq - Neon Audio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Syncopate:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="app-wrapper">
+        <header class="main-header">
+            <div class="logo">SONIQ<span>PRO</span></div>
+            <div id="connection-status" class="status-indicator">
+                <span class="dot"></span>
+                <span class="label">Disconnected</span>
+            </div>
+        </header>
+
+        <main class="player-stack">
+            <nav class="genre-nav">
+                <button class="nav-item" data-genre="ROCK">Rock</button>
+                <button class="nav-item" data-genre="ELECTRONICA">Beats</button>
+                <button class="nav-item" data-genre="BLUES">Blues</button>
+                <button class="nav-item" data-genre="DECADES">Retro</button>
+            </nav>
+
+            <div class="main-card">
+                <div class="card-glass">
+                    <div class="artwork-container">
+                        <div class="disk-outer">
+                            <div class="disk-inner">
+                                <div class="disk-core"></div>
+                            </div>
+                        </div>
+                        <div class="wave-visualizer">
+                            <span></span><span></span><span></span><span></span><span></span>
+                            <span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <div class="now-playing-box">
+                        <div class="scrolling-text">
+                            <span id="current-track">Sintonizando...</span>
+                        </div>
+                        <div id="current-artist" class="artist-name">Cargando artista</div>
+                    </div>
+
+                    <div class="station-meta">
+                        <h1 id="station-title">Select Genre</h1>
+                        <p id="station-subtitle">Ready to stream music</p>
+                    </div>
+
+                    <div class="controls-section">
+                        <div class="volume-container">
+                            <div class="volume-icon">🔈</div>
+                            <div class="slider-wrapper">
+                                <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="0.8">
+                            </div>
+                            <div class="volume-icon">🔊</div>
+                        </div>
+
+                        <div class="actions-group">
+                            <button id="btn-play" class="action-btn play" aria-label="Play">
+                                <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+                                <span>PLAY</span>
+                            </button>
+                            <button id="btn-stop" class="action-btn stop" aria-label="Stop">
+                                <svg viewBox="0 0 24 24"><path d="M6 6h12v12H6z" fill="currentColor"/></svg>
+                                <span>STOP</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Single bundled script - NO module imports needed -->
+    <script src="app.js"></script>
+</body>
+</html>
